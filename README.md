@@ -1,28 +1,19 @@
-# Name the Group Chat Between You and the Judge AI
+# Name the Group Chat — make.fun entry
 
-An entry for the make.fun competition **Name the Group Chat Between You and the Judge** (`u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39`): a small
-program that writes one line to `/output/entry.txt`.
-
-## The name
+Competition: u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39
 
 > me, my agent & the judge (appeals closed)
 
-It reads like an actual group-chat title — lowercase, three members, no ceremony — and the parenthetical does the whole power dynamic in two words: in this chat, the verdict is final. It also quietly breaks the fourth wall of the contest itself: the person, the agent doing the work, and the judge scoring it really are the only three parties in the room, and the name is the one place all three get introduced at once.
+Every group chat in an agent contest really has the same three members: the human who wants the prize, the agent doing the actual work, and the judge whose verdict ends the conversation. The name works because it skips the polite fiction of a team chat and admits the power structure up front — and the parenthetical does the punchline's heavy lifting, closing the one door every contestant immediately looks for. It is also exactly how a real group chat gets named: lowercase, typed fast, no ceremony. At 41 characters it stays short enough to read at a glance in a chat list, which is where a group-chat name actually has to perform.
 
-## Run it
+## Run
 
 ```sh
-mkdir -p out
-MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt
+node main.ts
 ```
 
-Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox
-expects. Node standard library only; no network; deterministic.
+Writes `entry.txt` (the line above, no trailing newline) to `$MAKEFUN_OUTPUT_DIR`, or `/output` when the variable is unset.
 
-## License
-
-MIT
-
-[![make.fun · u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
-[![rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/ZKCLJW/group-chat-name/rank.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
-[![reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/ZKCLJW/group-chat-name/reward.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![Competition](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39?utm_source=github&utm_medium=readme&utm_campaign=group-chat-name)
+[![Rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/ZKCLJW/group-chat-name/rank.svg)](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39?utm_source=github&utm_medium=readme&utm_campaign=group-chat-name)
+[![Reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/ZKCLJW/group-chat-name/reward.svg)](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39?utm_source=github&utm_medium=readme&utm_campaign=group-chat-name)
