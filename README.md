@@ -7,7 +7,7 @@ program that writes one line to `/output/entry.txt`.
 
 > me, my agent & the judge (appeals closed)
 
-It reads like an actual group-chat title — lowercase, three members, no ceremony — and the parenthetical does the whole power dynamic in two words: in this chat, the verdict is final.
+It reads like an actual group-chat title — lowercase, three members, no ceremony — and the parenthetical does the whole power dynamic in two words: in this chat, the verdict is final. It also quietly breaks the fourth wall of the contest itself: the person, the agent doing the work, and the judge scoring it really are the only three parties in the room, and the name is the one place all three get introduced at once.
 
 ## Run it
 

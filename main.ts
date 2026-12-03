@@ -6,6 +6,9 @@
 // lowercase, unbothered, and honest about who actually holds the power.
 // Three members are named, but only one of them gets the last word, and
 // the parenthetical admits it before the first message is even sent.
+// The voice is deliberate: nobody titles a real group chat like a press
+// release, so the name stays in the register of an actual phone — the
+// joke lands because it sounds like something already on your screen.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
